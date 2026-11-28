@@ -17,8 +17,8 @@ bed = 256;          // Bambu Lab P2S bed (mm)
 bed_margin = 3;     // keep-out at the bed edge
 
 /* [Display lid: measured with the hinges removed, PLACEHOLDER where marked] */
-lid_w = 361;        // outline width (measured)
-lid_h = 245;        // outline height, hinge stubs not included (measured)
+lid_w = 362;        // outline width (measured 36.2 cm)
+lid_h = 247.8;      // outline height, hinge stubs not included (measured 24.7-24.8 cm, taller end)
 lid_t = 7;          // thickness, glass to back cover, at the thickest point (measured: lid is flat, 6.7-7)
 lid_t_edge = 7;     // thickness 3 mm in from the outline; the clamp grips here (measured)
 lid_r = 3;          // corner radius (seen from the front), guessed small on purpose: too small only leaves a gap at the corner, too big stops the lid from seating
@@ -28,14 +28,14 @@ lip_w = 2;          // how far the clamp lip reaches over the lid's front edge (
 lip_w_bottom = 14;  // bottom lip: covers the open strip with the antennas and cables along the hinge edge
 // Hinge stubs: fixed to the lid (no screw), stick out on the glass side inside the bottom strip.
 // [x from the lid's left edge, width, height up from the bottom edge]; the right one mirrors at 44 mm from the right edge.
-stubs = [[44, 6, 8], [361 - 44 - 6, 6, 8]];
+stubs = [[44, 6, 8], [lid_w - 44 - 6, 6, 8]];
 stub_clear = 0.5;   // gap around a stub, per side
 stub_out = 12;      // how far a stub sticks out past the glass (measured)
 fit = 0.3;          // lid clearance per side
 // Cable bundle (eDP, touch, webcam, Wi-Fi) leaving the lid's bottom edge at the old hinge gap
 // x = 0 is the lid edge that sits on the right when you look at the glass (test_corner fit check: the cable sits ~70 mm from that corner)
-cable_exits = [[63.5, 15], [253.5, 15]]; // [start x, width]: centred ~70 mm and ~100 mm from the x = 0 edge (measured); round cables only, no ribbon
-cable_d = 4.5;            // channel depth below the lid edge, inside the bottom clamp wall
+cable_exits = [[61, 20], [251, 20]]; // [start x, width]: centred ~71 mm and ~101 mm from the x = 0 edge (measured), 20 mm wide so the bundles fit easily; round cables only, no ribbon
+cable_d = 5.5;            // channel depth below the lid edge, inside the bottom clamp wall (2 mm of wall stays)
 
 /* [Case] */
 clamp_wall = 6;           // clamp wall left, right and top: thick enough for an M2 heat-set insert (1.4 mm around the hole)

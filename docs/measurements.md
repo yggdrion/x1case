@@ -8,15 +8,15 @@ Order: lid first (1–18) unblocks the `test_corner` print. Board and cooler (19
 
 | # | What | Parameter | Value |
 |---|---|---|---|
-| 1 | Lid width, outer edge to outer edge | `lid_w` | 361 |
-| 2 | Lid height, outer edge to outer edge (hinge stubs not included) | `lid_h` | 245 |
+| 1 | Lid width, outer edge to outer edge | `lid_w` | 362 |
+| 2 | Lid height, outer edge to outer edge (hinge stubs not included) | `lid_h` | 247.8 |
 | 3 | Corner radius, seen from the front | `lid_r` | 3 (guessed small on purpose) |
 | 4 | Bezel left: lid edge to first lit pixel | `bezel[0]` | 8.8 |
 | 5 | Bezel right | `bezel[1]` | 8 |
 | 6 | Bezel top | `bezel[2]` | 14 |
 | 7 | Bezel bottom | `bezel[3]` | 37 |
 | 11 | Cable exit: start x from 0,0 | `cable_exits` | two exits, centred ~70 mm from the right edge and ~100 mm from the left edge (looking at the glass; checked with `test_corner`) |
-| 12 | Cable exit: width | `cable_exits` | round cables only, no ribbon: 15 mm channel |
+| 12 | Cable exit: width | `cable_exits` | round cables only, no ribbon: 20 mm channel (`cable_d` 5.5 mm deep) |
 | 16 | Thickness at the thickest point | `lid_t` | 6.7–7 (flat) |
 | 17 | Thickness 3 mm in from the edge (left / right / top / bottom) | `lid_t_edge` | 7 |
 
