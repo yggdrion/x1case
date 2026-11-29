@@ -8,7 +8,7 @@ Order: lid first (1–18) unblocks the `test_corner` print. Board and cooler (19
 
 | # | What | Parameter | Value |
 |---|---|---|---|
-| 1 | Lid width, outer edge to outer edge | `lid_w` | 362 |
+| 1 | Lid width, outer edge to outer edge | `lid_w` | 363 |
 | 2 | Lid height, outer edge to outer edge (hinge stubs not included) | `lid_h` | 247.8 |
 | 3 | Corner radius, seen from the front | `lid_r` | 3 (guessed small on purpose) |
 | 4 | Bezel left: lid edge to first lit pixel | `bezel[0]` | 8.8 |

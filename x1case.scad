@@ -17,7 +17,7 @@ bed = 256;          // Bambu Lab P2S bed (mm)
 bed_margin = 3;     // keep-out at the bed edge
 
 /* [Display lid: measured with the hinges removed, PLACEHOLDER where marked] */
-lid_w = 362;        // outline width (measured 36.2 cm)
+lid_w = 363;        // outline width (measured 36.2 cm, +1 mm for slack)
 lid_h = 247.8;      // outline height, hinge stubs not included (measured 24.7-24.8 cm, taller end)
 lid_t = 7;          // thickness, glass to back cover, at the thickest point (measured: lid is flat, 6.7-7)
 lid_t_edge = 7;     // thickness 3 mm in from the outline; the clamp grips here (measured)
